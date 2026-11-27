@@ -71,4 +71,4 @@ jobs:
 
       - name: Deployer les services
         shell: powershell
-        run: docker compose up -d --build
+        run: docker compose -p projet_fin_a_ia up -d --build
